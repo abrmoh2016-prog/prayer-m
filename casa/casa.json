@@ -1,13 +1,13 @@
 {
   "ville": "Casablanca",
   "ville_ar": "الدار البيضاء",
-  "scraped_at": "2026-12-05T03:55:37",
+  "scraped_at": "2026-12-06T03:35:35",
   "date_hijri": "Not available (JS)",
-  "date_gregorienne": "samedi 05 décembre 2026",
-  "heure": "03:55:37",
+  "date_gregorienne": "dimanche 06 décembre 2026",
+  "heure": "03:35:35",
   "prieres": {
-    "Fajr": "05:46",
-    "Dhuhr": "12:26",
+    "Fajr": "05:47",
+    "Dhuhr": "12:27",
     "Asr": "15:04",
     "Maghrib": "17:27",
     "Ishae": "18:46"
